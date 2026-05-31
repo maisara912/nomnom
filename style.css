@@ -1,0 +1,61 @@
+/* style.css */
+
+.title{
+    text-align:center;
+    margin-bottom:5px;
+}
+
+.sub{
+    text-align:center;
+    margin-top:0px;
+}
+
+.menu{
+    text-align:center;
+    margin-top:20px;
+}
+
+.line{
+    border:1px solid black;
+}
+
+.big-box{
+    width:700px;
+    height:180px;
+    border:4px solid gray;
+    border-radius:40px;
+    text-align:center;
+    padding-top:40px;
+    margin:auto;
+}
+
+.about-box{
+    width:300px;
+    height:140px;
+    border:2px solid black;
+    padding-top:10px;
+    padding-left:10px;
+}
+
+.product{
+    width:500px;
+}
+
+img{
+    border:2px solid black;
+}
+
+.order-title{
+    text-align:center;
+    margin-bottom:5px;
+}
+
+.order-box{
+    width:500px;
+}
+
+button{
+    display:block;
+    margin:auto;
+    padding:5px 20px;
+}
